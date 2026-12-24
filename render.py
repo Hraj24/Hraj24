@@ -26,7 +26,7 @@ NAME = "Harsh Raj"
 ROLE = "CYBER SECURITY ENGINEER"
 BIO = ["I focus on network security and on building",
        "backends that are hard to break into."]
-SITE = "hraj24.github.io/portfolio"
+SITE = "hraj24.github.io/Portfolio"
 PORTRAIT = ROOT / "assets" / "portrait.png"      # cut-out with transparency, or None
 
 # Colours taken from the portfolio's style.css
