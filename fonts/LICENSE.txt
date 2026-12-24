@@ -1,0 +1,2 @@
+Poppins, copyright The Poppins Project Authors (https://github.com/itfoundry/Poppins).
+Licensed under the SIL Open Font License 1.1: https://openfontlicense.org
